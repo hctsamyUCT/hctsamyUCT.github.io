@@ -1,7 +1,7 @@
 # CV pour la recherche de stage
 
-Le CV vise un stage en Science des Données (Data, Statistiques & BI) de **10 semaines à
-partir du 1er avril 2027**, avec mobilité France entière. Les compétences et dates
+Le CV vise un stage en Science des Données (Data, Statistiques & BI) rémunéré de **3 à 5 mois à
+partir d’avril 2027**, avec mobilité France entière. Les compétences et dates
 proviennent du parcours déjà décrit dans le dépôt ; aucun diplôme terminé,
 résultat chiffré ou outil utilisé en mission n'a été ajouté sans source.
 
