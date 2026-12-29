@@ -1,7 +1,7 @@
 # Présentation et outils de contrôle — 10 novembre 2026
 
 Le premier écran présente une candidature à un stage Data / BI, avec un démarrage
-en avril 2027 et une durée de 10 à 12 semaines. Les quatre contributions décrivent
+en avril 2027 et une durée de 3 à 5 mois (stage rémunéré). Les quatre contributions décrivent
 des missions et leur utilité pour une équipe ; les outils apparaissent ensuite,
 avec des liens vers les réalisations ou la formation correspondantes.
 

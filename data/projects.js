@@ -11,14 +11,14 @@ export const siteConfig = {
   profile: {
     name: "Samy Houchat",
     title: "Étudiant en science des données · Stage Data / BI",
-    headline: "En recherche d’un stage de 10 à 12 semaines dès avril 2027. Avec Python, SQL, Power BI et R, je transforme vos données brutes en flux automatisés, tableaux de bord interactifs et analyses utiles à vos décisions.",
-    availabilityBadge: "Stage Data / BI / Statistique · 10 à 12 semaines · avril 2027",
+    headline: "En recherche d’un stage rémunéré de 3 à 5 mois dès avril 2027. Avec Python, SQL, Power BI et R, je transforme vos données brutes en flux automatisés, tableaux de bord interactifs et analyses utiles à vos décisions.",
+    availabilityBadge: "Stage Data / BI / Statistique · 3 à 5 mois rémunérés · avril 2027",
     location: "France, Luxembourg, Suisse, Canada, Allemagne",
     email: "samyhctpro@gmail.com",
     linkedin: "https://www.linkedin.com/in/samyhouchat",
     githubUser: "https://github.com/HouchatSamy?tab=repositories",
     githubOrg: "https://github.com/AVDAdz/avdaAuto",
-    cvPdfPath: "assets/cv/CV_Samy_Houchat.pdf?v=f518cc9cd64a",
+    cvPdfPath: "assets/cv/CV_Samy_Houchat.pdf?v=f69f8e741069",
     photoPath: "assets/img/photo_opt.jpg"
   },
 
@@ -375,7 +375,7 @@ export const siteConfig = {
   ],
 
   internshipSearch: {
-    duration: "10 à 12 semaines",
+    duration: "3 à 5 mois",
     startDate: "Avril 2027",
     domain: "Analyse de données & Business Intelligence (Power BI, SQL, Python)",
     locationScope: "Aurillac / Mobilité : France, Luxembourg, Suisse, Canada, Allemagne (Titulaire du Permis B)",
