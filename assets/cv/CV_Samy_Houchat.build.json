@@ -1,13 +1,13 @@
 {
   "sources": {
-    "templates/cv.html": "a776ad052f32d907290285fedd3c9cb44a3d645967b0033e927bd71abcd2cebb",
-    "templates/cv-en.html": "661eaa7d4078be3dd52addac92e0564077e4025fd1bb08be777da95ec81a0db7",
+    "templates/cv.html": "436f9b8f630262c7751180bc9260fc6d33a70b02e91be06b0476c5e2ccf85f19",
+    "templates/cv-en.html": "7c7d5f7a4404cad5f2e429eda3fb4b89a53eea3fc25f447f9014be140ec6b3a7",
     "css/cv.css": "7502115b1fe5912cc0391524785d205d390c47214c5bbc7541e933e88be21c2b",
-    "cv_samy_houchat.html": "e8b4b9bcca89b6e0918b7a9a5c915aec68f3d4b43bc24960015b0187bed79416",
-    "cv_samy_houchat_en.html": "84e4e33c1ec21a1573cdc5e7d2e0289a2740e9c1d2c44cc18c6e0f18d6ea1137",
+    "cv_samy_houchat.html": "f84fa0c837241d11a2c15a67e08935cc38c39e96d75619788e2d933c3e56fd11",
+    "cv_samy_houchat_en.html": "f603e13b893333cfaa400bc3e83cdc6c8b931efe87fb38ebabd301d6dbba6b95",
     "assets/img/photo_opt.jpg": "46c21402adf685dc2b30185e60ae9c09b3d291ec6cbc08b1ca4476ce48531ad0",
     "assets/img/qr-portfolio-cv.svg": "95389ba53f85fb190f2e8ce4390caf48d863d3f69381b43f7d7fb4e455450f99"
   },
-  "pdf_sha256": "ed0d8f162e7a1cf4267c3295b8507b37168f63d0387e7f92bbc373a8103b2634",
-  "pdf_en_sha256": "5b40a0d4a2b5018e0d9c41be92c5b27b3e9144bb4747fee533cb2ba634a7c97c"
+  "pdf_sha256": "b76fa6962d4a983cc523e72982703a16d9582a16553ffe9ba1571374bc72c490",
+  "pdf_en_sha256": "10779694a73774b392220eda4340ba87d3efc3f96500ae87be4c759f5fef9de8"
 }
